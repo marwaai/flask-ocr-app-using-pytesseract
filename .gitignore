@@ -1,0 +1,14 @@
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+instance/
+.env
+uploads/
+.cache/
+*.sqlite3
+.dockerignore
+Scripts/
